@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amigo Secreto | Navidad</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js" defer></script>
+</head>
+
+<body class="pagina-inicio">
+
+  <div class="luces">
+    <span>✨</span><span>⭐</span><span>✨</span>
+    <span>⭐</span><span>✨</span><span>⭐</span>
+  </div>
+
+  <main class="contenedor-principal">
+
+    <div class="decoracion-superior">🎄 ❄️ 🎁 ❄️ 🎄</div>
+
+    <section class="tarjeta-principal">
+
+      <div class="icono-regalo">🎁</div>
+
+      <p class="subtitulo">UNA NAVIDAD ESPECIAL</p>
+
+      <h1>AMIGO<br><span>SECRETO</span></h1>
+
+      <div class="separador">✦ ✧ ✦</div>
+
+      <p class="descripcion">
+        La magia de la Navidad está en compartir.
+        ¡Descubre a quién tendrás que sorprender!
+      </p>
+
+      <div class="formulario">
+
+        <label for="nombre">Tu nombre completo</label>
+        <input
+          id="nombre"
+          type="text"
+          placeholder="Ej: María González"
+          autocomplete="name"
+        >
+
+        <label for="codigo">¿A qué sección perteneces?</label>
+        <select id="codigo">
+          <option value="">Selecciona tu sección</option>
+          <option value="Adulto">🎅 Adultos</option>
+          <option value="Niño">🧸 Niños</option>
+        </select>
+
+        <label for="clave">Tu código secreto</label>
+        <input
+          id="clave"
+          type="password"
+          placeholder="Mínimo 6 caracteres"
+          autocomplete="off"
+        >
+
+        <button class="boton-principal" onclick="participar()">
+          ENTRAR AL SORTEO 🎄
+        </button>
+
+        <p id="mensaje" class="mensaje"></p>
+
+      </div>
+
+      <p class="frase-final">
+        Un regalo puede cambiar una sonrisa ❤️
+      </p>
+
+    </section>
+
+    <div class="decoracion-inferior">
+      🎄 🎁 ⭐ 🎁 🎄
+    </div>
+
+  </main>
+
+  <footer class="pie-pagina">
+    <p>Hecho con ❤️ y espíritu navideño</p>
+    <a href="admin.html">Acceso administrador</a>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tu Amigo Secreto</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js" defer></script>
+</head>
+
+<body class="pagina-ruleta">
+
+  <main class="contenedor-principal">
+
+    <section class="tarjeta-ruleta">
+
+      <p class="subtitulo">🎄 LA MAGIA COMIENZA 🎄</p>
+
+      <h1>¡ES HORA DE<br><span>DESCUBRIR!</span></h1>
+
+      <p class="descripcion">
+        Gira la ruleta y descubre quién será tu amigo secreto.
+      </p>
+
+      <p class="descripcion">
+        Participante: <strong id="nombreParticipante"></strong>
+      </p>
+
+      <div class="flecha-ruleta">▼</div>
+
+      <div id="ruleta" class="ruleta">
+        <div class="centro-ruleta">🎁</div>
+      </div>
+
+      <button id="girar" class="boton-principal" onclick="girarRuleta()">
+        GIRAR RULETA 🎁
+      </button>
+
+      <div id="resultado" class="resultado"></div>
+
+      <button
+        class="boton-secundario"
+        onclick="cerrarSesion()"
+        style="display:none"
+      >
+        SALIR
+      </button>
+
+      <p class="frase-final">
+        ¡Recuerda mantener tu resultado en secreto! 🤫
+      </p>
+
+    </section>
+
+  </main>
+
+</body>
+</html>

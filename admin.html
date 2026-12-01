@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Administración | Amigo Secreto</title>
+  <link rel="stylesheet" href="estilos.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js"></script>
+</head>
+
+<body class="pagina-admin">
+
+  <main class="contenedor-principal">
+    <section class="tarjeta-admin">
+
+      <div class="icono-regalo">🔐</div>
+
+      <h1>ADMINISTRACIÓN</h1>
+      <p class="descripcion">Panel privado del Amigo Secreto</p>
+
+      <div id="adminLogin">
+        <input id="emailAdmin" type="email"
+          placeholder="Correo administrador"
+          autocomplete="email">
+
+        <input id="passwordAdmin" type="password"
+          placeholder="Contraseña"
+          autocomplete="current-password">
+
+        <button class="boton-principal" onclick="loginAdmin()">
+          INICIAR SESIÓN
+        </button>
+
+        <p id="mensajeAdmin" class="mensaje"></p>
+      </div>
+
+      <div id="adminPanel" class="oculto">
+
+        <h2>🎄 Panel de control</h2>
+
+        <h3>Agregar participante</h3>
+
+        <input id="nuevoNombre"
+          placeholder="Nombre completo"
+          autocomplete="off">
+
+        <select id="nuevaSeccion">
+          <option value="Adulto">Adulto</option>
+          <option value="Niño">Niño</option>
+        </select>
+
+        <input id="nuevoCodigo"
+          type="password"
+          placeholder="Código inicial del participante"
+          autocomplete="new-password">
+
+        <button class="boton-principal"
+          onclick="agregarParticipante()">
+          AGREGAR PARTICIPANTE
+        </button>
+
+        <button class="boton-secundario"
+          onclick="iniciarSorteo()">
+          INICIAR SORTEO
+        </button>
+
+        <p id="mensajeAdmin" class="mensaje"></p>
+
+        <h3>Participantes registrados</h3>
+
+        <div id="listaParticipantes"></div>
+
+        <button class="boton-secundario" onclick="cerrarAdmin()">
+          CERRAR SESIÓN
+        </button>
+
+      </div>
+
+      <a class="volver" href="index.html">← Volver al inicio</a>
+
+    </section>
+  </main>
+
+</body>
+</html>
